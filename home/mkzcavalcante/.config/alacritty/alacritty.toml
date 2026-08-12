@@ -1,0 +1,41 @@
+[window]
+dimensions = { columns = 100, lines = 30 }
+padding = { x = 8, y = 8 }
+opacity = 0.95
+
+[font]
+normal = { family = "Iosevka", style = "Medium" }
+bold = { family = "Iosevka", style = "Bold" }
+size = 15.0
+
+[colors.primary]
+background = '#0d0d11'
+foreground = '#dcd7ba'
+
+[colors.normal]
+black   = '#090618'
+red     = '#c34043'
+green   = '#76946a'
+yellow  = '#c0a36e'
+blue    = '#7e9cd8'
+magenta = '#957fb8'
+cyan    = '#7aa89f'
+white   = '#c8c093'
+
+[colors.bright]
+black   = '#727169'
+red     = '#e82424'
+green   = '#98bb6c'
+yellow  = '#e6c384'
+blue    = '#7fb4ca'
+magenta = '#938aa9'
+cyan    = '#7ebd00'
+white   = '#ffd5e6'
+
+[colors.cursor]
+text   = '#1f1f28'
+cursor = '#e6c384'
+
+[colors.selection]
+text       = '#dcd7ba'
+background = '#2d4f67'
